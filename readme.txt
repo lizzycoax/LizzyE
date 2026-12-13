@@ -2,7 +2,7 @@ LizzyE draws to a canvas with the id "canvas"
 
 the following are entries in the global variable "game"
 
-calls: an array of functions that will be called before every render
+calls: an array of functions that will be called before every frame
 
 texts: a table of textures (javascript images, must be loaded)
 
